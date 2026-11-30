@@ -365,6 +365,7 @@ footer p {
     font-size: 25px;
     margin: 0 12px;
     transition: 0.3s;
+   text-decoration:none;
 }
 
 .redes a:hover {
